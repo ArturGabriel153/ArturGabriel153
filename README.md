@@ -1,101 +1,106 @@
-<h1 align="center">Olá, eu sou o Artur Gabriel 👋</h1>
+<h1 align="center">Artur Gabriel</h1>
 
 <p align="center">
-  <strong>Engenheiro de Software · Desenvolvedor Full-Stack · Designer Gráfico</strong><br/>
-  Construindo sistemas internos que substituem ferramentas terceirizadas e otimizam a operação de empresas reais.
+  <strong>Desenvolvedor full-stack e designer</strong><br/>
+  Natal/RN. Construo sistemas que substituem ferramentas terceirizadas e mantenho no ar a infraestrutura onde eles rodam.
 </p>
 
 <p align="center">
-  <a href="https://portifolio-pessoal-puce-chi.vercel.app/">🌐 Portfólio</a> ·
-  <a href="https://www.linkedin.com/in/artur-gabriel-4863a9196/">💼 LinkedIn</a> ·
-  <a href="https://www.behance.net/arturgabriel">✦ Behance</a> ·
-  <a href="mailto:arturgabriel153@gmail.com">✉ E-mail</a>
+  <a href="https://portifolio-pessoal-puce-chi.vercel.app/">Portfólio</a> |
+  <a href="https://www.linkedin.com/in/artur-gabriel-4863a9196/">LinkedIn</a> |
+  <a href="https://www.behance.net/arturgabriel">Behance</a> |
+  <a href="mailto:arturgabriel153@gmail.com">E-mail</a>
 </p>
 
 ---
 
-## 🧠 Sobre
+## Sobre
 
-Desenvolvo a esteira de **sistemas internos** da Comercial Maranguape — hoje **7 sistemas em produção** atendendo diretoria, equipe de T.I, gestão de obras, frota, compliance e a operação multi-loja. Faço o ciclo completo: identifico a dor de negócio, proponho a solução, construo, apresento à diretoria e mantenho em produção.
+Sou o T.I. do Grupo Comercial Maranguape. Cuido do ciclo inteiro: entendo a dor da operação, proponho a solução, construo, apresento para a diretoria e mantenho em produção. Hoje são **9 sistemas em produção e uso diário** na empresa, todos rodando num servidor próprio que eu montei e mantenho.
 
-Também cuido da **infraestrutura**. Em julho de 2026 tirei os sistemas dos serviços de nuvem e migrei todos para um **servidor próprio dentro da empresa** — bancos, arquivos e autenticação — com proxy reverso, HTTPS, restrição por IP, backup diário e monitoramento.
-
-Curso **Engenharia de Software** na Estácio (formando em 2029). Venho do design — anos criando identidades visuais para marcas antes de migrar para o produto digital. Hoje cuido das duas pontas: o sistema que funciona e a interface que comunica.
+Venho do design, com anos de identidade visual antes de migrar para produto digital; por isso cuido das duas pontas: o sistema que funciona e a interface que comunica. Curso Engenharia de Software na Estácio.
 
 ---
 
-## 🚀 Sistemas em produção
+## O que construo
 
-| Sistema | O que faz | Stack |
-|---|---|---|
-| 🗂️ **[Sistema de Checklist](https://github.com/ArturGabriel153/Sistema-de-Checklist-Showcase)** | Verificação de conformidade entre lojas — diretoria envia, gerentes e equipe respondem com foto, ocorrências viram fluxo rastreável até a resolução. Checklist por equipamento e painéis com gráficos | React · Node.js · Supabase · JWT · Recharts |
-| ✈️ **[Travellogg](https://github.com/ArturGabriel153/Sistema-de-Despesas-Showcase)** | Gestão de despesas de viagens corporativas da diretoria — orçamento em tempo real, comprovantes pela câmera e PDF para prestação de contas | React · Node.js · Supabase · Firebase · Recharts |
-| 🖥️ **[Inventário TI 2.0](https://github.com/ArturGabriel153/Sistema-de-Inventario-de-t.i-Showcase)** | Operação completa do time de T.I — equipamentos, manutenções, dispositivos, quadro kanban, prioridade automática e relatórios PDF | React · Node.js · Supabase · Firebase |
-| 🏗️ **[Plataforma de Obras](https://github.com/ArturGabriel153/Sistema-de-Controle-de-Obras-Showcase)** | Gestão completa da construção de novas lojas — 14 módulos, contratos, orçamentos e alertas automáticos por e-mail | React · Node.js · Supabase · Firebase |
-| 🚗 **[Controle de Veículos](https://github.com/ArturGabriel153/Controle-de-Veiculos-Showcase)** | Gestão da frota corporativa — reservas com aprovação, controle de KM, troca de responsável auditada, termo de assinatura e quiosque em tablet com foto na retirada | React · Node.js · PostgreSQL · JWT |
-| 🛡️ **Canal de Denúncias** | Compliance e LGPD — envio anônimo, acompanhamento por protocolo, retenção e anonimização automáticas, 2FA no acesso do administrador e liberação restrita aos endereços da empresa | React · Node.js · Supabase · TOTP |
-| 💬 **GCM Conecta** | Mensageiro corporativo que substitui o Microsoft Teams no uso diário — conversas, grupos, menções e diretório da empresa, com isolamento de dados garantido pelo próprio banco | Next.js 15 · Prisma · PostgreSQL RLS · Docker |
-
-> Cada showcase tem README detalhado com problema de negócio, arquitetura, stack e trechos de código real.
+- **Sistemas internos** que trocam planilha, grupo de WhatsApp e ferramenta paga por fluxo rastreável
+- **Produtos SaaS** multi-inquilino, com isolamento de dados no próprio banco
+- **Aplicativos de desktop** para suporte e monitoramento
+- **Infraestrutura própria**: servidor, containers, proxy, backup e observabilidade
 
 ---
 
-## 💼 Produtos SaaS
-
-Plataformas próprias, pensadas para serem licenciadas por empresas — cada uma com demonstração guiada no portfólio.
+## Produtos
 
 | Produto | O que é | Stack |
 |---|---|---|
-| 🏠 **[ImobAnalytics AI](https://imobanalytics.vercel.app)** | SaaS de intermediação imobiliária **em produção, com cobrança real**: portal público por imobiliária, CRM, agenda anti-conflito, propostas com aceite online, contratos com assinatura eletrônica, financeiro com comissões automáticas e um agente de IA que qualifica leads | Next.js 15 · Express · Prisma · PostgreSQL · MapLibre · Socket.io · Stripe |
-| 📋 **TeamFlow** | SaaS B2B multi-inquilino de produtividade e gestão de equipes — quadros kanban sob medida, chat em tempo real, controle de tempo, relatórios e isolamento por empresa via RLS do PostgreSQL | Next.js 15 · Prisma · PostgreSQL RLS · Redis · NextAuth |
+| **[ImobAnalytics AI](https://imobanalytics.vercel.app)** | SaaS de intermediação imobiliária em produção, com cobrança real: portal público por imobiliária, CRM, agenda sem conflito, propostas com aceite online, contratos com assinatura eletrônica, gestão de locação, comissões automáticas e um agente de IA que qualifica leads | Next.js, Express, Prisma, PostgreSQL, Stripe |
+| **TeamFlow** | SaaS B2B de produtividade e gestão de equipes: quadros kanban, chat em tempo real, controle de tempo e isolamento por empresa via RLS do PostgreSQL | Next.js, Prisma, PostgreSQL RLS, Redis, NextAuth |
 
 ---
 
-## 🔧 Infraestrutura
+## Sistemas em uso na empresa
 
-Servidor **Proxmox** próprio hospedando 6 aplicações, montado e mantido por mim:
+Código privado, com dados e regras internas. Os que têm showcase público estão com link.
 
-- **Docker + Caddy** — cada aplicação em containers, proxy reverso compartilhado com HTTPS automático
-- **PostgreSQL + Supabase self-hosted** — bancos, storage e API, tudo local
-- **Tailscale Funnel** — exposição pública sem domínio próprio e sem abrir portas no roteador
-- **Restrição por IP** no Caddy para os sistemas sensíveis
-- **Backup diário automatizado** com 30 dias de retenção
-- **Monitoramento** — Uptime Kuma, Beszel, painel de TV com sondas HTTP reais e app de desktop próprio
+| Sistema | O que resolve |
+|---|---|
+| **GCM Conecta** | Mensageiro corporativo: conversas, grupos, menções, busca e diretório por departamento, com isolamento de dados garantido pelo banco |
+| **Trajeto** | Viagem, carro e verba num fluxo só: pedido do veículo, liberação da verba, carona e cinco perfis de acesso; substituiu dois sistemas anteriores |
+| **FrotaFlux** | Diária de viagem dos motoristas, com estados independentes e situação sempre calculada |
+| **[Sistema de Checklist](https://github.com/ArturGabriel153/Sistema-de-Checklist-Showcase)** | Conformidade entre lojas: a diretoria envia, a equipe responde com foto e as ocorrências são acompanhadas até a resolução |
+| **[Inventário de TI](https://github.com/ArturGabriel153/Sistema-de-Inventario-de-TI-Showcase)** | Equipamentos, manutenções e prioridade automática para a equipe de T.I. |
+| **[Plataforma de Obras](https://github.com/ArturGabriel153/Sistema-de-Controle-de-Obras-Showcase)** | Construção de novas lojas: 14 módulos, contratos, orçamentos e alertas automáticos |
+| **Canal de Denúncias** | Compliance e LGPD: envio anônimo, protocolo, anonimização automática e 2FA para o administrador |
+| **Painel de Status** | Tela na T.I. com sondas ponta a ponta de cada aplicação e do fornecimento de energia |
+| **Registro** | Diário do servidor: quedas, erros agrupados e uso, alimentando o painel |
+
+Sistemas anteriores, já descontinuados e absorvidos pelo Trajeto: [Controle de Veículos](https://github.com/ArturGabriel153/Controle-de-Veiculos-Showcase) e [TravelLogg](https://github.com/ArturGabriel153/Sistema-de-Despesas-Showcase).
 
 ---
 
-## 🛠️ Ferramentas próprias
+## Apps
 
-| Projeto | O que faz | Stack |
+| App | O que faz | Stack |
 |---|---|---|
-| 📊 **InfraMonitor** | Widget de desktop que monitora todos os meus sistemas e o servidor — containers, recursos e disponibilidade real, com alerta quando algo cai | Electron · React · TypeScript |
-| ✍️ **AssinaZap** | Insere a assinatura de quem está atendendo em cada mensagem do WhatsApp para computador, sem enviar nada para a internet | AutoHotkey v2 |
-| 🎮 **Nebula Strike Arcade** | Trabalho escolar de desviar de meteoros transformado em jogo de nave completo, com pixel art desenhada por código | p5.js · Canvas 2D |
+| **ConectaDesk** | Acesso remoto por código, no estilo AnyDesk, com chat, permissões por sessão e servidor de sinalização próprio | Electron, WebRTC, Node.js |
+| **InfraMonitor** | Widget de desktop que acompanha servidor, deploys e bancos e abre o erro já com contexto para correção | Electron, React, TypeScript |
+| **[AssinaZap](https://github.com/ArturGabriel153/AssinaZap)** | Assinatura automática em cada mensagem do WhatsApp para Windows, sem rede e sem telemetria | AutoHotkey v2 |
+| **DevFlow** | App gamificado de estudos de programação, com XP, ofensiva, ligas e missões diárias | React, PWA, Firebase Auth, Supabase |
 
 ---
 
-## 🧩 Stack
+## Infraestrutura
 
-**Frontend** — React · Next.js 15 · TypeScript · JavaScript · HTML5/CSS3 · Tailwind · GSAP · Recharts  
-**Backend** — Node.js · Express · Prisma · JWT · NextAuth · Firebase Admin SDK · Socket.io  
-**Banco de Dados** — PostgreSQL · Supabase · Redis · Firebase Auth  
-**Infra e DevOps** — Proxmox · Docker · Caddy · Nginx · Tailscale · GitHub Actions · Vercel · Render  
-**Integrações** — Stripe · Asaas/PIX · Brevo · Google Gemini · Web Push  
-**Design** — Figma · Photoshop · Illustrator · Canva
+Servidor próprio dentro da empresa, montado e mantido por mim, hospedando todos os sistemas internos:
 
----
-
-## 📫 Vamos conversar
-
-Aberto a parcerias, projetos freelance e conversas sobre tecnologia, produto e negócio.
-
-- ✉ **arturgabriel153@gmail.com**
-- 💼 [LinkedIn](https://www.linkedin.com/in/artur-gabriel-4863a9196/)
-- ✦ [Behance](https://www.behance.net/arturgabriel) — portfólio de design (10+ projetos)
-- 🌐 [Portfólio pessoal](https://portifolio-pessoal-puce-chi.vercel.app/)
+- **Proxmox** com container dedicado às aplicações
+- **Docker e Caddy**: cada aplicação isolada, proxy reverso compartilhado e HTTPS automático
+- **PostgreSQL e Supabase self-hosted**, com papel e limite de conexões por aplicação
+- **Tailscale** para acesso externo sem abrir portas no roteador, com vigia que detecta e corrige quedas
+- **Backup diário** com retenção de 30 dias
+- **Observabilidade própria**: sondas HTTP reais, agrupamento de erros e painel de status
 
 ---
 
-<div align="center">
-  <sub>Engenheiro de Software · Comercial Maranguape · Cursando Engenharia de Software na Estácio</sub>
-</div>
+## Stack
+
+**Frontend**: React, Next.js, TypeScript, JavaScript, Tailwind, GSAP, Recharts  
+**Backend**: Node.js, Express, Prisma, NextAuth, JWT, Socket.io, Firebase Admin  
+**Dados**: PostgreSQL (RLS), Supabase, Redis  
+**Desktop**: Electron, WebRTC, AutoHotkey  
+**Infra**: Proxmox, Docker, Caddy, Tailscale, GitHub Actions, Vercel, Render  
+**Integrações**: Stripe, Asaas/PIX, Brevo, Google Gemini, Web Push  
+**Design**: Figma, Photoshop, Illustrator
+
+---
+
+## Contato
+
+Aberto a parcerias, projetos freelance e boas conversas sobre produto e tecnologia.
+
+- **E-mail**: [arturgabriel153@gmail.com](mailto:arturgabriel153@gmail.com)
+- **LinkedIn**: [artur-gabriel-4863a9196](https://www.linkedin.com/in/artur-gabriel-4863a9196/)
+- **Behance**: [arturgabriel](https://www.behance.net/arturgabriel) (portfólio de design)
+- **Portfólio pessoal**: [portifolio-pessoal-puce-chi.vercel.app](https://portifolio-pessoal-puce-chi.vercel.app/)
