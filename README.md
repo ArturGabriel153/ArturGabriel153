@@ -26,7 +26,7 @@ Venho do design, com anos de identidade visual antes de migrar para produto digi
 
 - **Sistemas internos** que trocam planilha, grupo de WhatsApp e ferramenta paga por fluxo rastreável
 - **Produtos SaaS** multi-inquilino, com isolamento de dados no próprio banco
-- **Aplicativos de desktop** para suporte e monitoramento
+- **Aplicativos de desktop** para suporte remoto
 - **Infraestrutura própria**: servidor, containers, proxy, backup e observabilidade
 
 ---
@@ -42,19 +42,21 @@ Venho do design, com anos de identidade visual antes de migrar para produto digi
 
 ## Sistemas em uso na empresa
 
-Código privado, com dados e regras internas. Os que têm showcase público estão com link.
+Código privado, com dados e regras internas. Cada link leva a uma vitrine pública, com telas de dados fictícios.
 
 | Sistema | O que resolve |
 |---|---|
-| **GCM Conecta** | Mensageiro corporativo: conversas, grupos, menções, busca e diretório por departamento, com isolamento de dados garantido pelo banco |
-| **Trajeto** | Viagem, carro e verba num fluxo só: pedido do veículo, liberação da verba, carona e cinco perfis de acesso; substituiu dois sistemas anteriores |
-| **FrotaFlux** | Diária de viagem dos motoristas, com estados independentes e situação sempre calculada |
-| **[Sistema de Checklist](https://github.com/ArturGabriel153/Sistema-de-Checklist-Showcase)** | Conformidade entre lojas: a diretoria envia, a equipe responde com foto e as ocorrências são acompanhadas até a resolução |
-| **[Inventário de TI](https://github.com/ArturGabriel153/Sistema-de-Inventario-de-TI-Showcase)** | Equipamentos, manutenções e prioridade automática para a equipe de T.I. |
-| **[Plataforma de Obras](https://github.com/ArturGabriel153/Sistema-de-Controle-de-Obras-Showcase)** | Construção de novas lojas: 14 módulos, contratos, orçamentos e alertas automáticos |
-| **Canal de Denúncias** | Compliance e LGPD: envio anônimo, protocolo, anonimização automática e 2FA para o administrador |
-| **Painel de Status** | Tela na T.I. com sondas ponta a ponta de cada aplicação e do fornecimento de energia |
-| **Registro** | Diário do servidor: quedas, erros agrupados e uso, alimentando o painel |
+| **[GCM Conecta](https://github.com/ArturGabriel153/GCM-Conecta-Showcase)** | Mensageiro corporativo: conversas, grupos, menções, busca e diretório por departamento, com isolamento de dados garantido pelo banco |
+| **[Trajeto](https://github.com/ArturGabriel153/Trajeto-Showcase)** | Viagem, carro e verba num fluxo só: duas liberações independentes, carona e cinco perfis de acesso; substituiu dois sistemas anteriores |
+| **[FrotaFlux](https://github.com/ArturGabriel153/FrotaFlux-Showcase)** | Diárias, recarga de cartão e prestação de contas dos motoristas, em que quem lança não aprova |
+| **[Sistema de Checklist](https://github.com/ArturGabriel153/Sistema-de-Checklist-Showcase)** | Conformidade entre lojas: resposta com foto, ocorrência acompanhada, orçamento e pagamento |
+| **[Inventário de T.I. 2.0](https://github.com/ArturGabriel153/Sistema-de-Inventario-de-TI-Showcase)** | Equipamentos, manutenções com prioridade automática e quadro de tarefas |
+| **[Rede e Links](https://github.com/ArturGabriel153/Rede-e-Links-Showcase)** | A conexão de oito lojas medida a cada 30 segundos, com painel de TV e alerta sonoro |
+| **[Obrix](https://github.com/ArturGabriel153/Sistema-de-Controle-de-Obras-Showcase)** | Obras: etapas, pagamentos, notas fiscais, contratos, materiais e quadro de tarefas |
+| **[Canal de Denúncias](https://github.com/ArturGabriel153/Canal-de-Denuncias-Showcase)** | Compliance e LGPD: relato anônimo, protocolo e anonimização automática |
+| **[Hub GCM](https://github.com/ArturGabriel153/Hub-GCM-Showcase)** | Uma porta de entrada para os sistemas, com login único e passe de 60 segundos |
+| **[Painel Central de T.I.](https://github.com/ArturGabriel153/Painel-Central-de-TI-Showcase)** | Contas, pedidos de senha e saúde de todos os sistemas numa tela |
+| **[Observabilidade](https://github.com/ArturGabriel153/Observabilidade-Showcase)** | Registro de erros, painel de status na TV e um vigia do banco com 111 verificações |
 
 Sistemas anteriores, já descontinuados e absorvidos pelo Trajeto: [Controle de Veículos](https://github.com/ArturGabriel153/Controle-de-Veiculos-Showcase) e [TravelLogg](https://github.com/ArturGabriel153/Sistema-de-Despesas-Showcase).
 
@@ -64,8 +66,8 @@ Sistemas anteriores, já descontinuados e absorvidos pelo Trajeto: [Controle de 
 
 | App | O que faz | Stack |
 |---|---|---|
-| **ConectaDesk** | Acesso remoto por código, no estilo AnyDesk, com chat, permissões por sessão e servidor de sinalização próprio | Electron, WebRTC, Node.js |
-| **InfraMonitor** | Widget de desktop que acompanha servidor, deploys e bancos e abre o erro já com contexto para correção | Electron, React, TypeScript |
+| **[ConectaDesk](https://github.com/ArturGabriel153/ConectaDesk-Showcase)** | Acesso remoto por código, no estilo AnyDesk, com chat, permissões por sessão e servidor de sinalização próprio | Electron, WebRTC, Node.js |
+| **[Aprova 2027](https://github.com/ArturGabriel153/Aprova-2027-Showcase)** | Plano de estudos para concursos que se ajusta sozinho, com mapa de editais do Brasil e testes com IA | Next.js, PostgreSQL, Gemini, Groq |
 | **[AssinaZap](https://github.com/ArturGabriel153/AssinaZap)** | Assinatura automática em cada mensagem do WhatsApp para Windows, sem rede e sem telemetria | AutoHotkey v2 |
 | **DevFlow** | App gamificado de estudos de programação, com XP, ofensiva, ligas e missões diárias | React, PWA, Firebase Auth, Supabase |
 
@@ -78,8 +80,8 @@ Servidor próprio dentro da empresa, montado e mantido por mim, hospedando todos
 - **Proxmox** com container dedicado às aplicações
 - **Docker e Caddy**: cada aplicação isolada, proxy reverso compartilhado e HTTPS automático
 - **PostgreSQL e Supabase self-hosted**, com papel e limite de conexões por aplicação
-- **Tailscale** para acesso externo sem abrir portas no roteador, com vigia que detecta e corrige quedas
-- **Backup diário** com retenção de 30 dias
+- **Cloudflare Tunnel e Tailscale** para acesso externo sem abrir portas no roteador
+- **Backup diário em três lugares**, com restauração já testada
 - **Observabilidade própria**: sondas HTTP reais, agrupamento de erros e painel de status
 
 ---
