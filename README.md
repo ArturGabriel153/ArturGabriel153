@@ -35,8 +35,9 @@ Venho do design, com anos de identidade visual antes de migrar para produto digi
 
 | Produto | O que é | Stack |
 |---|---|---|
-| **[ImobAnalytics AI](https://imobanalytics.vercel.app)** | SaaS de intermediação imobiliária em produção, com cobrança real: portal público por imobiliária, CRM, agenda sem conflito, propostas com aceite online, contratos com assinatura eletrônica, gestão de locação, comissões automáticas e um agente de IA que qualifica leads | Next.js, Express, Prisma, PostgreSQL, Stripe |
-| **TeamFlow** | SaaS B2B de produtividade e gestão de equipes: quadros kanban, chat em tempo real, controle de tempo e isolamento por empresa via RLS do PostgreSQL | Next.js, Prisma, PostgreSQL RLS, Redis, NextAuth |
+| **[ImobAnalytics AI](https://imobanalytics.vercel.app)** | SaaS de intermediação imobiliária em produção, com cobrança real: portal público por imobiliária, CRM, agenda sem conflito, propostas com aceite online, contratos com assinatura eletrônica, gestão de locação, comissões automáticas e um agente de IA que qualifica leads ([vitrine](https://github.com/ArturGabriel153/ImobAnalytics-Showcase)) | Next.js, Express, Prisma, PostgreSQL, Stripe |
+| **[TeamFlow](https://github.com/ArturGabriel153/TeamFlow-Showcase)** | SaaS B2B de produtividade e gestão de equipes: quadros kanban, chat em tempo real, controle de tempo e isolamento por empresa via RLS do PostgreSQL | Next.js, Prisma, PostgreSQL RLS, Redis, NextAuth |
+| **[Vem Quente](https://github.com/ArturGabriel153/Vem-Quente-Showcase)** | Marca e sistema de um restaurante de quentinhas: pedidos de todos os canais num quadro só, cozinha, caixa, estoque e financeiro | React, Supabase, PostgreSQL, GSAP, PWA, Mercado Pago |
 
 ---
 
@@ -69,7 +70,7 @@ Sistemas anteriores, já descontinuados e absorvidos pelo Trajeto: [Controle de 
 | **[ConectaDesk](https://github.com/ArturGabriel153/ConectaDesk-Showcase)** | Acesso remoto por código, no estilo AnyDesk, com chat, permissões por sessão e servidor de sinalização próprio | Electron, WebRTC, Node.js |
 | **[Aprova 2027](https://github.com/ArturGabriel153/Aprova-2027-Showcase)** | Plano de estudos para concursos que se ajusta sozinho, com mapa de editais do Brasil e testes com IA | Next.js, PostgreSQL, Gemini, Groq |
 | **[AssinaZap](https://github.com/ArturGabriel153/AssinaZap)** | Assinatura automática em cada mensagem do WhatsApp para Windows, sem rede e sem telemetria | AutoHotkey v2 |
-| **DevFlow** | App gamificado de estudos de programação, com XP, ofensiva, ligas e missões diárias | React, PWA, Firebase Auth, Supabase |
+| **[DevFlow](https://github.com/ArturGabriel153/DevFlow-Showcase)** | App gamificado de estudos de programação, com XP, ofensiva, ligas e missões diárias | React, PWA, Firebase Auth, Supabase |
 
 ---
 
